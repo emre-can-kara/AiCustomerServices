@@ -1,0 +1,180 @@
+﻿[
+  {
+    "id": 1,
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship our suspension products worldwide to over 50 countries including Turkey, Germany, USA, Canada, Australia, and many others. Shipping costs are calculated automatically at checkout based on your location.",
+    "category": "shipping",
+    "subcategory": "international",
+    "keywords": [
+      "ship",
+      "international",
+      "worldwide",
+      "abroad",
+      "global",
+      "overseas",
+      "export"
+    ],
+    "priority": "high",
+    "tags": [
+      "shipping",
+      "international",
+      "worldwide"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Do you ship to Turkey?",
+    "answer": "Yes, we ship to Turkey! Delivery typically takes 10-14 business days with full tracking. Shipping costs range from $25-45 depending on the size and weight of your order. All customs documentation is handled by us.",
+    "category": "shipping",
+    "subcategory": "country-specific",
+    "keywords": [
+      "turkey",
+      "turkish",
+      "ship",
+      "deliver",
+      "international"
+    ],
+    "priority": "high",
+    "tags": [
+      "shipping",
+      "turkey",
+      "international"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What suspension parts do you offer?",
+    "answer": "We offer a comprehensive range of suspension components including premium shocks, struts, coilovers, lowering springs, air suspension systems, bushings, sway bars, and complete suspension kits. All parts are available for most vehicle makes and models from 1990 onwards.",
+    "category": "products",
+    "subcategory": "catalog",
+    "keywords": [
+      "suspension",
+      "parts",
+      "shocks",
+      "struts",
+      "springs",
+      "coilovers",
+      "components",
+      "catalog",
+      "available"
+    ],
+    "priority": "high",
+    "tags": [
+      "products",
+      "suspension",
+      "catalog"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return policy for all unused items in original packaging. Custom or special-order suspension components may have different return conditions. Return shipping is free for defective items, while customer returns incur a 15% restocking fee.",
+    "category": "policy",
+    "subcategory": "returns",
+    "keywords": [
+      "return",
+      "policy",
+      "refund",
+      "exchange",
+      "warranty",
+      "money back",
+      "unused"
+    ],
+    "priority": "medium",
+    "tags": [
+      "policy",
+      "returns",
+      "warranty"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How long does shipping take?",
+    "answer": "Domestic shipping (USA/Canada) takes 3-5 business days via standard delivery, or 1-2 days for express. International shipping varies by destination: Europe (7-10 days), Asia/Australia (10-14 days), other regions (14-21 days). All orders include tracking information.",
+    "category": "shipping",
+    "subcategory": "delivery-time",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "time",
+      "how long",
+      "duration",
+      "fast",
+      "express",
+      "standard"
+    ],
+    "priority": "high",
+    "tags": [
+      "shipping",
+      "delivery",
+      "time"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Do you offer installation guides?",
+    "answer": "Yes! We provide detailed installation guides with step-by-step instructions, torque specifications, and video tutorials for all our suspension products. For complex installations, we recommend consulting with a certified mechanic or suspension specialist.",
+    "category": "support",
+    "subcategory": "installation",
+    "keywords": [
+      "installation",
+      "install",
+      "guide",
+      "instructions",
+      "help",
+      "tutorial",
+      "video",
+      "how to"
+    ],
+    "priority": "medium",
+    "tags": [
+      "support",
+      "installation",
+      "guides"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What are your shipping costs?",
+    "answer": "Shipping costs are calculated based on weight, dimensions, and destination. Domestic shipping starts at $9.99, while international rates vary by country. Turkey: $25-45, Germany: $20-35, UK: $22-38, Australia: $30-50. Free shipping on orders over $299 within the USA.",
+    "category": "shipping",
+    "subcategory": "costs",
+    "keywords": [
+      "shipping",
+      "cost",
+      "price",
+      "fees",
+      "rates",
+      "expensive",
+      "cheap",
+      "free"
+    ],
+    "priority": "high",
+    "tags": [
+      "shipping",
+      "costs",
+      "pricing"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Do you provide warranties?",
+    "answer": "All our suspension products come with manufacturer warranties ranging from 1-5 years depending on the brand and component type. We also offer our own 90-day satisfaction guarantee. Warranty claims are processed quickly with direct manufacturer support.",
+    "category": "policy",
+    "subcategory": "warranty",
+    "keywords": [
+      "warranty",
+      "guarantee",
+      "coverage",
+      "protection",
+      "defect",
+      "manufacturer"
+    ],
+    "priority": "medium",
+    "tags": [
+      "policy",
+      "warranty",
+      "guarantee"
+    ]
+  }
+]
